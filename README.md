@@ -11,6 +11,7 @@ with the chip passed through).
 ./mystic.py white          # all zones static white, reverts on power cycle
 ./mystic.py off --save     # all zones off, saved to the chip
 ./mystic.py ff8800
+./mystic.py cycle E15F5E 3E4ECA DCE300 --period 3   # software crossfade loop, not saved
 ```
 
 Needs write access to the hidraw node, e.g. the udev rules from `openrgb --generate-udev-rules`.
