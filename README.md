@@ -24,3 +24,7 @@ Needs write access to the hidraw node, e.g. the udev rules from `openrgb --gener
 - Tested on a B550-A PRO (MS-7C56) with a Deepcool AS500 on the ARGB header. Other boards:
   change `VID_PID`; zone layout may differ.
 - Use at your own risk; `--save` writes to the controller's flash.
+
+## Licence
+
+MIT, see `LICENSE`. The packet layout is derived from OpenRGB (GPL-2.0-or-later); only the protocol facts were used, no code was copied.
